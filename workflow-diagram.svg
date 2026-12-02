@@ -1,0 +1,271 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="100%" height="100%" style="background:#F9FAF8; font-family:'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;">
+  <defs>
+    <!-- Arrowhead marker -->
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2E4036"/>
+    </marker>
+    <!-- Subtle drop shadow -->
+    <filter id="boxShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.04"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Border Frame -->
+  <rect x="10" y="10" width="1180" height="610" rx="10" fill="#F9FAF8" stroke="#E5E7EB" stroke-width="1.5"/>
+
+  <!-- ==================== TOP 4 INPUT BOXES ==================== -->
+  <!-- Box 1 -->
+  <g filter="url(#boxShadow)">
+    <rect x="40" y="32" width="250" height="58" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1.2"/>
+    <text x="165" y="56" fill="#111827" font-size="13" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Business teams</text>
+    <text x="165" y="73" fill="#6B7280" font-size="10.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">People &#183; requests &#183; approvals</text>
+  </g>
+
+  <!-- Box 2 -->
+  <g filter="url(#boxShadow)">
+    <rect x="330" y="32" width="250" height="58" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1.2"/>
+    <text x="455" y="56" fill="#111827" font-size="13" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Customer activity</text>
+    <text x="455" y="73" fill="#6B7280" font-size="10.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Enquiries &#183; service &#183; feedback</text>
+  </g>
+
+  <!-- Box 3 -->
+  <g filter="url(#boxShadow)">
+    <rect x="620" y="32" width="250" height="58" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1.2"/>
+    <text x="745" y="56" fill="#111827" font-size="13" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Connected tools</text>
+    <text x="745" y="73" fill="#6B7280" font-size="10.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">CRM &#183; finance &#183; contact center</text>
+  </g>
+
+  <!-- Box 4 -->
+  <g filter="url(#boxShadow)">
+    <rect x="910" y="32" width="250" height="58" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1.2"/>
+    <text x="1035" y="56" fill="#111827" font-size="13" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Recurring processes</text>
+    <text x="1035" y="73" fill="#6B7280" font-size="10.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Tasks &#183; records &#183; handoffs</text>
+  </g>
+
+  <!-- ==================== CONVERGING CURVED LINES ==================== -->
+  <g fill="none" stroke="#2E4036" stroke-width="1.2">
+    <!-- From Box 1 (165, 90) to Hub Top (600, 160) -->
+    <path d="M 165 90 C 165 142, 570 140, 600 160"/>
+    <!-- From Box 2 (455, 90) to Hub Top (600, 160) -->
+    <path d="M 455 90 C 455 138, 585 145, 600 160"/>
+    <!-- From Box 3 (745, 90) to Hub Top (600, 160) -->
+    <path d="M 745 90 C 745 138, 615 145, 600 160"/>
+    <!-- From Box 4 (1035, 90) to Hub Top (600, 160) -->
+    <path d="M 1035 90 C 1035 142, 630 140, 600 160"/>
+  </g>
+
+  <!-- ==================== CENTRAL HUB: IMPROX OPERATIONS ==================== -->
+  <g filter="url(#boxShadow)">
+    <rect x="335" y="160" width="530" height="64" rx="2" fill="#284234" stroke="#1D3328" stroke-width="1.5"/>
+    <text x="600" y="188" fill="#FFFFFF" font-size="18" font-weight="700" text-anchor="middle" font-family="'Montserrat', sans-serif" letter-spacing="0.5">Improx Operations</text>
+    <text x="600" y="208" fill="#E2ECE6" font-size="11" font-weight="400" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Dedicated people &#183; connected technology &#183; clear workflows</text>
+  </g>
+
+  <!-- ==================== DISTRIBUTION NETWORK (FROM HUB TO 7 PILLARS) ==================== -->
+  <!-- Vertical Trunk from Hub Bottom -->
+  <line x1="600" y1="224" x2="600" y2="252" stroke="#2E4036" stroke-width="1.2"/>
+  <!-- Horizontal Distribution Bus -->
+  <line x1="112" y1="252" x2="1088" y2="252" stroke="#2E4036" stroke-width="1.2"/>
+
+  <!-- ==================== 7 EXECUTION PILLARS ==================== -->
+
+  <!-- ===== COLUMN 01: Workflow Automation ===== -->
+  <!-- Drop Line to Col 1 -->
+  <line x1="112" y1="252" x2="112" y2="272" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Card Header -->
+  <g filter="url(#boxShadow)">
+    <rect x="40" y="272" width="144" height="60" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1.2"/>
+    <text x="112" y="291" fill="#C08A63" font-size="10.5" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">01</text>
+    <text x="112" y="307" fill="#111827" font-size="11.5" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Workflow</text>
+    <text x="112" y="321" fill="#111827" font-size="11.5" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Automation</text>
+  </g>
+  <!-- Arrow 1 -> Step 1 -->
+  <line x1="112" y1="332" x2="112" y2="350" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Step 1 Card -->
+  <g filter="url(#boxShadow)">
+    <rect x="40" y="350" width="144" height="38" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1"/>
+    <text x="112" y="373" fill="#374151" font-size="10.5" font-weight="500" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Map repeatable work</text>
+  </g>
+  <!-- Arrow Step 1 -> Step 2 -->
+  <line x1="112" y1="388" x2="112" y2="406" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Step 2 Card -->
+  <g filter="url(#boxShadow)">
+    <rect x="40" y="406" width="144" height="38" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1"/>
+    <text x="112" y="429" fill="#374151" font-size="10.5" font-weight="500" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Route routine steps</text>
+  </g>
+  <!-- Line to bottom collection bus -->
+  <line x1="112" y1="444" x2="112" y2="476" stroke="#2E4036" stroke-width="1.2"/>
+
+  <!-- ===== COLUMN 02: Back Office & finances ===== -->
+  <!-- Drop Line to Col 2 -->
+  <line x1="274" y1="252" x2="274" y2="272" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Card Header -->
+  <g filter="url(#boxShadow)">
+    <rect x="202" y="272" width="144" height="60" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1.2"/>
+    <text x="274" y="291" fill="#C08A63" font-size="10.5" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">02</text>
+    <text x="274" y="307" fill="#111827" font-size="11.5" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Back Office &amp;</text>
+    <text x="274" y="321" fill="#111827" font-size="11.5" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">finances</text>
+  </g>
+  <!-- Arrow -> Step 1 -->
+  <line x1="274" y1="332" x2="274" y2="350" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Step 1 Card -->
+  <g filter="url(#boxShadow)">
+    <rect x="202" y="350" width="144" height="38" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1"/>
+    <text x="274" y="373" fill="#374151" font-size="10.5" font-weight="500" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Document processing</text>
+  </g>
+  <!-- Arrow Step 1 -> Step 2 -->
+  <line x1="274" y1="388" x2="274" y2="406" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Step 2 Card -->
+  <g filter="url(#boxShadow)">
+    <rect x="202" y="406" width="144" height="38" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1"/>
+    <text x="274" y="429" fill="#374151" font-size="10.5" font-weight="500" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Finance admin</text>
+  </g>
+  <!-- Line to bottom collection bus -->
+  <line x1="274" y1="444" x2="274" y2="476" stroke="#2E4036" stroke-width="1.2"/>
+
+  <!-- ===== COLUMN 03: CRM and helpdesk Software ===== -->
+  <!-- Drop Line to Col 3 -->
+  <line x1="437" y1="252" x2="437" y2="272" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Card Header -->
+  <g filter="url(#boxShadow)">
+    <rect x="365" y="272" width="144" height="60" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1.2"/>
+    <text x="437" y="291" fill="#C08A63" font-size="10.5" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">03</text>
+    <text x="437" y="307" fill="#111827" font-size="11" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">CRM and helpdesk</text>
+    <text x="437" y="321" fill="#111827" font-size="11" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Software</text>
+  </g>
+  <!-- Arrow -> Step 1 -->
+  <line x1="437" y1="332" x2="437" y2="350" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Step 1 Card -->
+  <g filter="url(#boxShadow)">
+    <rect x="365" y="350" width="144" height="38" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1"/>
+    <text x="437" y="373" fill="#374151" font-size="10.5" font-weight="500" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Record updates</text>
+  </g>
+  <!-- Arrow Step 1 -> Step 2 -->
+  <line x1="437" y1="388" x2="437" y2="406" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Step 2 Card -->
+  <g filter="url(#boxShadow)">
+    <rect x="365" y="406" width="144" height="38" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1"/>
+    <text x="437" y="429" fill="#374151" font-size="10.5" font-weight="500" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Queue coordination</text>
+  </g>
+  <!-- Line to bottom collection bus -->
+  <line x1="437" y1="444" x2="437" y2="476" stroke="#2E4036" stroke-width="1.2"/>
+
+  <!-- ===== COLUMN 04: Cloud Contact Center ===== -->
+  <!-- Drop Line to Col 4 -->
+  <line x1="600" y1="252" x2="600" y2="272" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Card Header -->
+  <g filter="url(#boxShadow)">
+    <rect x="528" y="272" width="144" height="60" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1.2"/>
+    <text x="600" y="291" fill="#C08A63" font-size="10.5" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">04</text>
+    <text x="600" y="307" fill="#111827" font-size="11.5" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Cloud Contact</text>
+    <text x="600" y="321" fill="#111827" font-size="11.5" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Center</text>
+  </g>
+  <!-- Arrow -> Step 1 -->
+  <line x1="600" y1="332" x2="600" y2="350" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Step 1 Card -->
+  <g filter="url(#boxShadow)">
+    <rect x="528" y="350" width="144" height="38" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1"/>
+    <text x="600" y="373" fill="#374151" font-size="10.5" font-weight="500" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Route conversations</text>
+  </g>
+  <!-- Arrow Step 1 -> Step 2 -->
+  <line x1="600" y1="388" x2="600" y2="406" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Step 2 Card -->
+  <g filter="url(#boxShadow)">
+    <rect x="528" y="406" width="144" height="38" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1"/>
+    <text x="600" y="429" fill="#374151" font-size="10.5" font-weight="500" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Maintain channels</text>
+  </g>
+  <!-- Line to bottom collection bus -->
+  <line x1="600" y1="444" x2="600" y2="476" stroke="#2E4036" stroke-width="1.2"/>
+
+  <!-- ===== COLUMN 05: Maintaining Audit logs ===== -->
+  <!-- Drop Line to Col 5 -->
+  <line x1="763" y1="252" x2="763" y2="272" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Card Header -->
+  <g filter="url(#boxShadow)">
+    <rect x="691" y="272" width="144" height="60" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1.2"/>
+    <text x="763" y="291" fill="#C08A63" font-size="10.5" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">05</text>
+    <text x="763" y="307" fill="#111827" font-size="11" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Maintaining Audit</text>
+    <text x="763" y="321" fill="#111827" font-size="11" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">logs</text>
+  </g>
+  <!-- Arrow -> Step 1 -->
+  <line x1="763" y1="332" x2="763" y2="350" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Step 1 Card -->
+  <g filter="url(#boxShadow)">
+    <rect x="691" y="350" width="144" height="38" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1"/>
+    <text x="763" y="373" fill="#374151" font-size="10.5" font-weight="500" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Capture key actions</text>
+  </g>
+  <!-- Arrow Step 1 -> Step 2 -->
+  <line x1="763" y1="388" x2="763" y2="406" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Step 2 Card -->
+  <g filter="url(#boxShadow)">
+    <rect x="691" y="406" width="144" height="38" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1"/>
+    <text x="763" y="429" fill="#374151" font-size="10.5" font-weight="500" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Review activity</text>
+  </g>
+  <!-- Line to bottom collection bus -->
+  <line x1="763" y1="444" x2="763" y2="476" stroke="#2E4036" stroke-width="1.2"/>
+
+  <!-- ===== COLUMN 06: full Follow ups ===== -->
+  <!-- Drop Line to Col 6 -->
+  <line x1="925" y1="252" x2="925" y2="272" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Card Header -->
+  <g filter="url(#boxShadow)">
+    <rect x="853" y="272" width="144" height="60" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1.2"/>
+    <text x="925" y="291" fill="#C08A63" font-size="10.5" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">06</text>
+    <text x="925" y="314" fill="#111827" font-size="11.5" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">full Follow ups</text>
+  </g>
+  <!-- Arrow -> Step 1 -->
+  <line x1="925" y1="332" x2="925" y2="350" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Step 1 Card -->
+  <g filter="url(#boxShadow)">
+    <rect x="853" y="350" width="144" height="38" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1"/>
+    <text x="925" y="373" fill="#374151" font-size="10.5" font-weight="500" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Track open items</text>
+  </g>
+  <!-- Arrow Step 1 -> Step 2 -->
+  <line x1="925" y1="388" x2="925" y2="406" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Step 2 Card -->
+  <g filter="url(#boxShadow)">
+    <rect x="853" y="406" width="144" height="38" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1"/>
+    <text x="925" y="429" fill="#374151" font-size="10.5" font-weight="500" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Prompt next steps</text>
+  </g>
+  <!-- Line to bottom collection bus -->
+  <line x1="925" y1="444" x2="925" y2="476" stroke="#2E4036" stroke-width="1.2"/>
+
+  <!-- ===== COLUMN 07: Virtual Desktop Infrastructure ===== -->
+  <!-- Drop Line to Col 7 -->
+  <line x1="1088" y1="252" x2="1088" y2="272" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Card Header -->
+  <g filter="url(#boxShadow)">
+    <rect x="1016" y="272" width="144" height="60" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1.2"/>
+    <text x="1088" y="291" fill="#C08A63" font-size="10.5" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">07</text>
+    <text x="1088" y="307" fill="#111827" font-size="11" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Virtual Desktop</text>
+    <text x="1088" y="321" fill="#111827" font-size="11" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Infrastructure</text>
+  </g>
+  <!-- Arrow -> Step 1 -->
+  <line x1="1088" y1="332" x2="1088" y2="350" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Step 1 Card -->
+  <g filter="url(#boxShadow)">
+    <rect x="1016" y="350" width="144" height="38" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1"/>
+    <text x="1088" y="373" fill="#374151" font-size="10.5" font-weight="500" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Provision workspaces</text>
+  </g>
+  <!-- Arrow Step 1 -> Step 2 -->
+  <line x1="1088" y1="388" x2="1088" y2="406" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <!-- Step 2 Card -->
+  <g filter="url(#boxShadow)">
+    <rect x="1016" y="406" width="144" height="38" rx="2" fill="#FFFFFF" stroke="#2E4036" stroke-width="1"/>
+    <text x="1088" y="429" fill="#374151" font-size="10.5" font-weight="500" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Assign virtual support</text>
+  </g>
+  <!-- Line to bottom collection bus -->
+  <line x1="1088" y1="444" x2="1088" y2="476" stroke="#2E4036" stroke-width="1.2"/>
+
+  <!-- ==================== BOTTOM COLLECTION BUS ==================== -->
+  <line x1="112" y1="476" x2="1088" y2="476" stroke="#2E4036" stroke-width="1.2"/>
+  <!-- Central trunk to bottom box -->
+  <line x1="600" y1="476" x2="600" y2="512" stroke="#2E4036" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+  <!-- ==================== BOTTOM BOX: OPERATIONAL VISIBILITY & REPORTING ==================== -->
+  <g filter="url(#boxShadow)">
+    <rect x="335" y="514" width="530" height="66" rx="2" fill="#FFFFFF" stroke="#C08A63" stroke-width="1.5"/>
+    <text x="600" y="541" fill="#111827" font-size="16" font-weight="700" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Operational visibility &amp; reporting</text>
+    <text x="600" y="561" fill="#6B7280" font-size="11" font-weight="400" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif">Queue status &#183; activity records &#183; next actions</text>
+  </g>
+</svg>
